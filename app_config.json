@@ -1,5 +1,5 @@
 {
   "tax_rate": 0.08,
-  "maintenance_mode": true,
+  "maintenance_mode": false,
   "discount_bug_active": false
 }
